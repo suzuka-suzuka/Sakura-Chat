@@ -1,0 +1,31 @@
+runtime:
+  mockAI: true
+  provider: gateway
+models:
+  default: ""
+  items: []
+providers:
+  gateway:
+    id: gateway
+    name: Vercel AI Gateway
+    enabled: true
+    apiKey: ""
+    baseUrl: https://ai-gateway.vercel.sh/v3/ai
+  openai:
+    id: openai
+    name: OpenAI
+    enabled: false
+    apiKey: ""
+    baseUrl: https://api.openai.com/v1
+  gemini:
+    id: gemini
+    name: Gemini
+    enabled: false
+    apiKey: ""
+    baseUrl: https://generativelanguage.googleapis.com/v1beta
+  openrouter:
+    id: openrouter
+    name: OpenRouter
+    enabled: false
+    apiKey: ""
+    baseUrl: https://openrouter.ai/api/v1
